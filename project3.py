@@ -12,3 +12,5 @@ print(f"Duplicate Rows    : {df.duplicated().sum()}")
 print("\n Missing values per column :")
 print(df.isnull().sum())
 
+# Remove extra spaces & standardize text casing
+df['Name'] = df['Name'].str.strip().str.title()

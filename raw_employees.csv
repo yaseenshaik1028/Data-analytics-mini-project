@@ -1,0 +1,21 @@
+EmpID,Name,Gender,Age,Department,Salary,City
+101,  Aarav Sharma  ,Male,28,it,65000,Bengaluru
+102,Priya Nair,Female,34,HR,52000,Hyderabad
+103,Rohan Verma  ,Male,26,Finance,58000,Chennai
+104,Ananya Reddy,Female,,IT,72000,Bengaluru
+105,  Vikram Rao,Male,42,marketing,61000,Mumbai
+106,Sneha Patel,Female,31,Finance,,Pune
+107,Karthik Iyer,Male,29,it,68000,Hyderabad
+108,Divya Menon,Female,38,,75000,Bengaluru
+109,Arjun Das  ,Male,,hr,49000,Chennai
+110,Meera Joshi,Female,25,Marketing,53000,Mumbai
+103,Rohan Verma  ,Male,26,Finance,58000,Chennai
+111,Siddharth Kulkarni,Male,35,IT,82000,Bengaluru
+112,Neha Gupta,Female,33,finance,64000,Pune
+113,Rahul Chawla,Male,45,IT,90000,Hyderabad
+114,Kavya Sri,Female,27,HR,,Bengaluru
+107,Karthik Iyer,Male,29,it,68000,Hyderabad
+115,Varun Tej,Male,,Marketing,59000,Chennai
+116,Pooja Hegde,Female,30,IT,74000,Hyderabad
+117,Nikhil Kumar,Male,36,,67000,Pune
+118,Swathi Reddy,Female,29,hr,51000,Bengaluru
