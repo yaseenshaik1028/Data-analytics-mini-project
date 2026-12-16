@@ -25,3 +25,17 @@ df = df.drop_duplicates(subset='EmpID', keep='first').reset_index(drop=True)
 
 print(f"\n Rows after deleting duplicates : {len(df)}")
 
+# calculate median age and average salary ignoring null values
+median_age = int(np.nanmedian(df['Age'].to_numpy()))
+mean_salary = np.round(np.nanmean(df['Salary'].to_numpy()), 0)
+
+# Pandas: Fill missing values cleanly
+df['Age'] = df['Age'].fillna(median_age).astype(int)
+df['Salary'] = df['Salary'].fillna(mean_salary)
+df['Department'] = df['Department'].fillna('Unassigned')
+
+print("\n--- Missing Values After Cleaning ---")
+print(df.isnull().sum())
+
+
+
