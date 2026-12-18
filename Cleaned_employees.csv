@@ -1,0 +1,19 @@
+EmpID,Name,Gender,Age,Department,Salary,City,Salary_Band,Annual_Bonus,Total_Package
+101,Aarav Sharma,Male,28,IT,65000.0,Bengaluru,Senior,7800.0,72800.0
+102,Priya Nair,Female,34,HR,52000.0,Hyderabad,Junior/Mid,5200.0,57200.0
+103,Rohan Verma,Male,26,Finance,58000.0,Chennai,Junior/Mid,6960.0,64960.0
+104,Ananya Reddy,Female,31,IT,72000.0,Bengaluru,Senior,8640.0,80640.0
+105,Vikram Rao,Male,42,Marketing,61000.0,Mumbai,Junior/Mid,6100.0,67100.0
+106,Sneha Patel,Female,31,Finance,65000.0,Pune,Senior,7800.0,72800.0
+107,Karthik Iyer,Male,29,IT,68000.0,Hyderabad,Senior,8160.0,76160.0
+108,Divya Menon,Female,38,Unassigned,75000.0,Bengaluru,Senior,7500.0,82500.0
+109,Arjun Das,Male,31,HR,49000.0,Chennai,Junior/Mid,4900.0,53900.0
+110,Meera Joshi,Female,25,Marketing,53000.0,Mumbai,Junior/Mid,5300.0,58300.0
+111,Siddharth Kulkarni,Male,35,IT,82000.0,Bengaluru,Senior,9840.0,91840.0
+112,Neha Gupta,Female,33,Finance,64000.0,Pune,Junior/Mid,7680.0,71680.0
+113,Rahul Chawla,Male,45,IT,90000.0,Hyderabad,Senior,10800.0,100800.0
+114,Kavya Sri,Female,27,HR,65000.0,Bengaluru,Senior,6500.0,71500.0
+115,Varun Tej,Male,31,Marketing,59000.0,Chennai,Junior/Mid,5900.0,64900.0
+116,Pooja Hegde,Female,30,IT,74000.0,Hyderabad,Senior,8880.0,82880.0
+117,Nikhil Kumar,Male,36,Unassigned,67000.0,Pune,Senior,6700.0,73700.0
+118,Swathi Reddy,Female,29,HR,51000.0,Bengaluru,Junior/Mid,5100.0,56100.0
