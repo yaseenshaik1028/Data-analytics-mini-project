@@ -15,9 +15,14 @@ discount_rules = {
     'Groceries': 0.05
 }
 
+# map each category to its discount rate
 df['Discount_Rate'] = df['Category'].map(discount_rules)
 
-# vectrorized gross sales, discount, gst and net revenue
-qty = df['Quantity'].to_numpy()
+# extract numerical columns into 1d numpy arrays
+quantity = df['Quantity'].to_numpy()
 price = df['Unit_Price'].to_numpy()
-disc_rate = df['Discount_Rate'].to_numpy()
+discount_rate = df['Discount_Rate'].to_numpy()
+
+
+
+
