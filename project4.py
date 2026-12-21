@@ -30,6 +30,27 @@ taxable_amt = gross_sales - discount_amt
 gts_amt = np.round(taxable_amt * 0.18, 2)
 net_revenue = np.round(taxable_amt + gts_amt, 2)
 
+df['Gross_Sales'] = gross_sales
+df['Discount_Amt'] = discount_amt
+df['Gst_18%'] = gts_amt 
+df['Net_Revenue'] = net_revenue
+
+# classify orders using 25th and 75th percentiles
+p75 = np.percentile(net_revenue, 75)
+p25 = np.percentile(net_revenue, 25)
+
+def classify_orders(amount):
+    if amount >= p75:
+        return 'high value'
+    elif amount >= p25:
+        return 'medium value'
+    else:
+        return 'low value'
+df['Order_tier'] = df('Net_Revenue').apply('classify_orders')
+
+
+
+
 
 
 
