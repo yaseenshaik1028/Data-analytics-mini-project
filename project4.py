@@ -23,6 +23,14 @@ quantity = df['Quantity'].to_numpy()
 price = df['Unit_Price'].to_numpy()
 discount_rate = df['Discount_Rate'].to_numpy()
 
+# vectoraized billing calculations
+gross_sales = quantity * price 
+discount_amt = np.round(gross_sales * discount_rate, 2)
+taxable_amt = gross_sales - discount_amt
+gts_amt = np.round(taxable_amt * 0.18, 2)
+net_revenue = np.round(taxable_amt + gts_amt, 2)
+
+
 
 
 
