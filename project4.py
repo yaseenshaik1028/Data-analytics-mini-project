@@ -41,12 +41,32 @@ p25 = np.percentile(net_revenue, 25)
 
 def classify_orders(amount):
     if amount >= p75:
-        return 'high value'
+        return 'High value'
     elif amount >= p25:
-        return 'medium value'
+        return 'Medium value'
     else:
         return 'low value'
 df['Order_tier'] = df('Net_Revenue').apply('classify_orders')
+
+# filter high value orders paid via cradit or upi((
+top_digital_orders = df[(df['Order_Tier'] == 'High Value') & (df['Payment_Mode'].isin(['Card', 'UPI']))]
+
+# category performance summery
+category_report = (
+    df.groupby('Category', as_index=False)
+    .agg(
+        Orders=('OrderID', 'count'),
+        Units_Sold=('Quantity', 'sum'),
+        Total_Discount=('Discount_Amt', 'sum'),
+        Avg_Net_Sale=('Net_Revenue', 'mean'),
+        Total_Net_Revenue=('Net_Revenue', 'sum')
+    )
+    .sort_values(by='Total_Net_Revenue', ascending=False)
+)
+
+
+
+
 
 
 
