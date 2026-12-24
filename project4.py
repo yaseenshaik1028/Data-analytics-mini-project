@@ -64,7 +64,21 @@ category_report = (
     .sort_values(by='Total_Net_Revenue', ascending=False)
 )
 
+category_report['Avg_Net_Sale'] = np.round(category_report['Avg_Net_Sale'], 2)
+category_report['Revenue_Share (%)'] = np.round((category_report['Total_Net_Revenue'] / np.sum(net_revenue)) * 100, 2
+)
 
+# pivot table (city vs category net revenue)
+city_category_pivot = pd.pivot_table(
+    df,
+    values='Net_Revenue',
+    index='City',
+    columns='Category',
+    aggfunc='sum',
+    fill_value=0,
+    margins=True,
+    margins_name='Total'
+).round(2)
 
 
 
